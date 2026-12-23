@@ -1,0 +1,1 @@
+{"name":"EPN APK release","image":"mcr.microsoft.com/devcontainers/base:ubuntu","features":{"ghcr.io/devcontainers/features/github-cli:1":{}},"customizations":{"codespaces":{"repositories":{"epnbd/epn-bangladesh":{"permissions":{"contents":"read"}}}}}}
